@@ -1,0 +1,21 @@
+# Scan output
+findings/
+results/
+scanout/
+*-SCAN.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets / session data
+.env
+.env.*
+session.py
+*.cookie
+
+# OS
+.DS_Store
+Thumbs.db
